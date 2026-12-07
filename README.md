@@ -8,5 +8,5 @@ Consultant and engineer - How can I help you today?
 
 ## Find me
 
-- [LinkedIn](https://www.linkedin.com/fsbrowne
-- [Website](https://dallasmobile.org)
+- LinkedIn - https://www.linkedin.com/in/fsbrowne
+- Dallas Mobile - https://dallasmobile.org
