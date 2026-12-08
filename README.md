@@ -1,6 +1,6 @@
 # Hi, I'm Frank Stuart Browne 
 
-Consultant and engineer - How can I help you today?
+Management consultant with a knack for engineering - How can I help you today?
 
 ## Projects
 
